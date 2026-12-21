@@ -1,0 +1,1 @@
+{"type":"cmdAck","replyTo":3,"ok":false,"id":"camera.record.busy","message":"A recording is already active on the phone.","fix":"Stop the current recording before starting a new one."}
