@@ -1,1 +1,1 @@
-{"type":"error","replyTo":null,"id":"camera.app.protocol","message":"The phone app speaks link protocol 1, and AImation speaks 2.","fix":"Update the phone app."}
+{"type":"error","replyTo":null,"id":"camera.app.protocol","message":"The phone app speaks link protocol 2, and AImation speaks 3.","fix":"Update the phone app."}

@@ -1,1 +1,1 @@
-{"type":"welcome","protocol":2,"shared":"a1b2c3d","session":"0123456789abcdef0123456789abcdef","ackSeq":1240,"take":"take-20261218-101500","configure":{"lens":"back-wide","w":3840,"h":2160,"fps":60,"mbps":80,"keyInterval_s":1},"savedTakes":[]}
+{"type":"welcome","protocol":3,"shared":"a1b2c3d","session":"0123456789abcdef0123456789abcdef","ackSeq":1240,"take":"take-20261218-101500","configure":{"lens":"back-wide","w":3840,"h":2160,"fps":30,"mbps":80,"keyInterval_s":1,"depth":true,"depthFps":30},"savedTakes":[]}

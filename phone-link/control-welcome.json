@@ -1,1 +1,1 @@
-{"type":"welcome","protocol":2,"shared":"a1b2c3d","session":"0123456789abcdef0123456789abcdef","ackSeq":0,"take":null,"savedTakes":["take-20261218-101500"]}
+{"type":"welcome","protocol":3,"shared":"a1b2c3d","session":"0123456789abcdef0123456789abcdef","ackSeq":0,"take":null,"savedTakes":["take-20261218-101500"]}
